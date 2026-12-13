@@ -11,5 +11,5 @@
 <p>&nbsp;<img align="center" src="https://github-stats-extended.vercel.app/api?username=manugame&show_icons=true&theme=dark" alt="manugame" /></p>
 
 <p align="center">
-<a href="https://instagram.com/manugame_" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="manugame" height="30" width="30" /></a>
+<a href="https://instagram.com/manubrnt_" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="manugame" height="30" width="30" /></a>
 </p>
